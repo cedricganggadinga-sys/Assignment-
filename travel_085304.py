@@ -1,0 +1,16 @@
+
+travel_list=['Cameroon', 'Egypt', 'Ghana','Morocco','Nigeria']
+print(travel_list)
+print("sorting the location list")
+print(sorted(travel_list))
+print(travel_list)
+print(sorted(travel_list, reverse=True))
+print(travel_list)
+travel_list.reverse()
+print(travel_list)
+travel_list.reverse()
+print(travel_list)
+travel_list.sort()
+print(travel_list)
+travel_list.sort(reverse=True)
+print(travel_list)
